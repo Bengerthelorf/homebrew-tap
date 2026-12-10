@@ -5,19 +5,19 @@ class Pikpaktui < Formula
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.70/pikpaktui-aarch64-macos.tar.gz"
-      sha256 "62b8d77e1ab9ed47b497cd7d863b7533e7191293270bf8e611b2490c36b60839"
+      url "https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-aarch64-macos.tar.gz"
+      sha256 "f27d44e109ed31cda6660c3464d88d6e323f17a5afa46b5b744917333fb75131"
     else
-      url "https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.70/pikpaktui-x86_64-macos.tar.gz"
-      sha256 "678eafff73174bd99678580f0e28f4bb5008f916d250e1cd38dafd69d3b6d704"
+      url "https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-x86_64-macos.tar.gz"
+      sha256 "b82b1a66c7cd3f729c084db545102d593b258cfb2a2ef2c7872caac937ab9db4"
     end
   elsif OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.70/pikpaktui-aarch64-linux.tar.gz"
-      sha256 "ccf8786e6e4dc8db6e10599743ac03f62226cc7e1612c65aa27275de2a36260a"
+      url "https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-aarch64-linux.tar.gz"
+      sha256 "38dfbfb3d1cdd1c27111d3dcd5faef6a50dc0ea740f566b55fd9956347fbd217"
     else
-      url "https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.70/pikpaktui-x86_64-linux.tar.gz"
-      sha256 "0bbc7a3264396f32df903ceac8b5c4e315b2c6ffb0da895ba1e934c963daf3c7"
+      url "https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-x86_64-linux.tar.gz"
+      sha256 "ea05c2ac0ae34de166686cab6a962c389290b87373a5fbe19be63edb7ff7a6b0"
     end
   end
 
