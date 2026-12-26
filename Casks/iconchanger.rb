@@ -1,6 +1,6 @@
 cask "iconchanger" do
-  version "1.5.0"
-  sha256 "d0e0e50bd57adb6551e7ed5d21ae74023019daa3acbf0c71a80332a2ecbd714a"
+  version "1.5.1"
+  sha256 "624ef0a1bd81d71e8e94a4bcfae6bc6e06583cc9f4353984025a0ad08f3b3244"
 
   url "https://github.com/Bengerthelorf/macIconChanger/releases/download/v#{version}/IconChanger.dmg"
   name "IconChanger"
